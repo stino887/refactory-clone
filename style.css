@@ -1,0 +1,595 @@
+/* ---------------- HEADER ---------------- */
+.main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    height: 45px;
+}
+
+/* NAVIGATION */
+.nav-menu ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu ul li a {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* SEARCH ICON */
+.search-icon {
+    width: 45px;
+    height: 45px;
+    background: #D4EA2F;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.search-icon span {
+    font-size: 20px;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero-section {
+    background-image: url('your-image.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.btn.purple { background: #5A1E80; color: white; }
+.btn.green { background: #C9E82C; color: black; }
+.btn.white { background: white; color: black; }
+
+
+
+/* ---------------- HERO SECTION ---------------- */
+.hero-section {
+    background-image: url('your-hero-image.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    background: #ffcc00;
+    color: #000;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #e6b800;
+    color: #fff;
+}
+
+
+
+/* ---------------- HERO TEXT ---------------- */
+.hero-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    text-align: center;
+}
+
+.hero-center h1 {
+    font-size: 48px;
+    color: white;
+}
+
+
+/* ---------------- CENTER PARAGRAPH ---------------- */
+.center-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    text-align: center;
+}
+
+.center-text p {
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+    margin: 0;
+}
+
+
+/* ---------------- HERO BACKGROUND ---------------- */
+.hero-bg {
+    background-image: url('https://refactory.academy/wp-content/uploads/2025/09/MAL_6245-1024x682.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+
+/* ---------------- BUTTONS ---------------- */
+.button-container {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ffcc00;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e6b800;
+    color: #fff;
+}
+
+
+/* ---------------- ACADEMY SECTION ---------------- */
+.academy-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: white;
+    padding: 50px 80px;
+    gap: 40px;
+}
+
+.academy-text {
+    width: 50%;
+}
+
+.academy-text h2 {
+    font-size: 38px;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.academy-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.learn-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ffcc00;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+    margin-bottom: 40px;
+}
+
+.learn-btn:hover {
+    background: #e6b800;
+    color: #fff;
+}
+
+.academy-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+/* ---------------- FEATURED COURSES ---------------- */
+.featured-section {
+    text-align: center;
+}
+
+.small-title {
+    font-size: 20px;
+    color: #0066cc;
+    margin-bottom: 10px;
+}
+
+.big-title {
+    font-size: 40px;
+    color: #003366;
+    margin-bottom: 40px;
+}
+
+.courses-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.course-card {
+    width: 32%;
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.course-card img {
+    width: 60%;
+    height: 60%;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    font-size: 24px;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* ------------ SUCCESS SECTION (Dark Blue Only) ------------ */
+.success-section {
+    background: #032d4d;       /* Deep refactory blue */
+    padding: 80px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    color: white;
+}
+
+/* Left tilted images */
+.success-left {
+    width: 45%;
+    position: relative;
+}
+
+.tilt-img {
+    width: 70%;
+    border: 8px solid white;
+    border-radius: 8px;
+    position: absolute;
+    transform: rotate(-8deg);
+}
+
+.img1 {
+    top: -20px;
+    left: 10px;
+}
+
+.img2 {
+    top: 100px;
+    left: 40px;
+    transform: rotate(8deg);
+}
+
+/* Right side content */
+.success-right {
+    width: 50%;
+}
+
+.success-right h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.success-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-box h3 {
+    font-size: 45px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.stat-box p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.program-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background: #f2f6fa; /* Light blue/gray background like screenshot */
+    gap: 40px;
+}
+
+/* Left Side */
+.program-left {
+    width: 50%;
+}
+
+.program-left h2 {
+    font-size: 36px;
+    color: #004b82; /* Deep blue */
+    margin-bottom: 10px;
+}
+
+.program-left h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #003b66;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.program-left p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Logos */
+.partners {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.partners img {
+    height: 45px;
+}
+
+.partner-mini {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    color: #444;
+}
+
+.partner-mini img {
+    height: 45px;
+    margin-top: 5px;
+}
+
+/* Button */
+.learn-btn {
+    display: inline-block;
+    background: #c7db38;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #003b66;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Right Side Image */
+.program-right {
+    width: 50%;
+}
+
+.program-right img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.ug-summit-hero {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    background: url('ug-dev-summit-image.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+/* Dark bottom gradient overlay */
+.ug-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+    z-index: 1;
+}
+
+/* Content on top of overlay */
+.ug-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 40px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.ug-logo {
+    height: 90px;
+}
+
+/* Right side text */
+.ug-content h1 {
+    font-size: 42px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.ug-btn {
+    display: inline-block;
+    background: #d6e43f;
+    padding: 12px 28px;
+    border-radius: 6px;
+    color: #003b66;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.refactory-footer {
+    background: linear-gradient(90deg, #3b0a5a, #4c0069, #39024f);
+    padding: 60px 80px 30px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Footer Columns */
+.footer-col {
+    width: 22%;
+    min-width: 200px;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    color: #4ad9d9;
+    margin-bottom: 15px;
+}
+
+.footer-col p,
+.footer-col a {
+    color: #dcdcdc;
+    font-size: 15px;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-bottom: 20px;
+}
+
+/* Social icons row */
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-icons img {
+    height: 38px;
+    width: 38px;
+    border-radius: 50%;
+}
+
+/* Divider line */
+.footer-line {
+    border: none;
+    border-top: 1px solid #b7b7b7;
+    margin: 40px 0 20px;
+}
+
+/* Bottom copyright */
+copyright {
+    text-align: center;
+    color: #e6e6e6;
+    font-size: 14px;
+}
+
